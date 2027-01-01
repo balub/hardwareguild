@@ -1,13 +1,12 @@
 # HANDOFF: Open Hardware Guild website
 
-Last updated: 2027-01-01 (serious redesign, DEPLOYED from branch `feat/serious-redesign`)
+Last updated: 2027-01-01 (serious redesign, live, and merged to `main`)
 
 ## What this is
 
 A one-page static site for the Open Hardware Guild, the relaunch of Absurd
 Industries as an open hardware community for India. Live domain:
-`openhardwareguild.org`. **The redesign is live, but this branch is not committed or
-merged. Do not deploy from `main` until it is, or the old design comes back.**
+`openhardwareguild.org`. The live site matches `main`.
 
 Goal of the redesign: same values, but taken seriously as people doing real
 hardware work, without being dull. Balu's reference for the mood is
@@ -95,13 +94,13 @@ IBM Plex Mono, Archivo) load from another site.
 
 ## Not done
 
-- Not committed or merged. No social preview image. No auto-deploy.
+- No social preview image. No auto-deploy.
 
 ## Next steps, in priority order
 
 1. Confirm the contact email. Ask the three project maintainers.
 2. Get photos of Amit and Srinivasan.
-3. Commit this branch and merge it to `main`.
+3. Connect the GitHub repo to Cloudflare, so a push to `main` deploys by itself.
 4. Add a discussion channel and a social preview image.
 
 ## Check a change didn't break anything
